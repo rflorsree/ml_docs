@@ -1,0 +1,21 @@
+Campo,Valor,Descripción
+paging.total,1,Total de resultados
+paging.offset,0,Offset de paginación
+paging.limit,50,Límite de resultados
+results[0].id,1234567890,ID del pago
+results[0].transaction_amount,100.0,Monto de la transacción
+results[0].currency_id,ARS,Moneda
+results[0].status,approved,Estado del pago
+results[0].status_detail,accredited,Detalle del estado
+results[0].operation_type,regular_payment,Tipo de operación
+results[0].date_created,2016-02-25T15:53:38.000-04:00,Fecha de creación
+results[0].date_approved,2016-02-25T15:53:38.000-04:00,Fecha de aprobación
+results[0].payment_method_id,visa,ID del método de pago
+results[0].payment_type_id,credit_card,Tipo de pago
+results[0].collector.id,987654321,ID del cobrador
+results[0].collector.nickname,VENDEDOR123,Nickname del cobrador
+results[0].payer.id,123456789,ID del pagador
+results[0].payer.email,comprador@example.com,Email del pagador
+results[0].order.id,1068825849,ID de la orden
+results[0].order.type,mercadolibre,Tipo de orden
+

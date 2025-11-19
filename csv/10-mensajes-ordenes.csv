@@ -1,0 +1,28 @@
+Campo,Valor,Descripción
+order_id,1068825849,ID de la orden
+messages[0].id,9876543210,ID del mensaje
+messages[0].from.id,123456789,ID del remitente
+messages[0].from.nickname,COMPRADOR123,Nickname del remitente
+messages[0].from.user_type,buyer,Tipo de usuario remitente
+messages[0].to.id,987654321,ID del destinatario
+messages[0].to.nickname,VENDEDOR123,Nickname del destinatario
+messages[0].to.user_type,seller,Tipo de usuario destinatario
+messages[0].text,¿Cuándo llegará el producto?,Texto del mensaje
+messages[0].date_created,2016-02-26T10:00:00.000-04:00,Fecha de creación
+messages[0].date_read,2016-02-26T10:05:00.000-04:00,Fecha de lectura
+messages[0].status,read,Estado del mensaje
+messages[1].id,9876543211,ID del mensaje
+messages[1].from.id,987654321,ID del remitente
+messages[1].from.nickname,VENDEDOR123,Nickname del remitente
+messages[1].from.user_type,seller,Tipo de usuario remitente
+messages[1].to.id,123456789,ID del destinatario
+messages[1].to.nickname,COMPRADOR123,Nickname del destinatario
+messages[1].to.user_type,buyer,Tipo de usuario destinatario
+messages[1].text,El producto llegará en 3 días hábiles,Texto del mensaje
+messages[1].date_created,2016-02-26T10:10:00.000-04:00,Fecha de creación
+messages[1].date_read,2016-02-26T10:15:00.000-04:00,Fecha de lectura
+messages[1].status,read,Estado del mensaje
+paging.total,2,Total de mensajes
+paging.offset,0,Offset de paginación
+paging.limit,50,Límite de resultados
+

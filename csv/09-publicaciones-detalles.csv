@@ -1,0 +1,42 @@
+Campo,Valor,Descripción
+id,MLA123456,ID del ítem
+site_id,MLA,ID del sitio
+title,Producto de ejemplo,Título del producto
+subtitle,,Subtítulo
+seller_id,987654321,ID del vendedor
+category_id,MLA3530,ID de categoría
+official_store_id,,ID de tienda oficial
+price,100.0,Precio
+base_price,100.0,Precio base
+original_price,,Precio original
+currency_id,ARS,Moneda
+initial_quantity,10,Cantidad inicial
+available_quantity,10,Cantidad disponible
+sold_quantity,5,Cantidad vendida
+buying_mode,buy_it_now,Modo de compra
+listing_type_id,gold_special,ID del tipo de publicación
+start_time,2016-02-20T10:00:00.000-04:00,Fecha de inicio
+stop_time,2026-02-20T10:00:00.000-04:00,Fecha de fin
+condition,new,Condición del producto
+permalink,https://articulo.mercadolibre.com.ar/MLA-123456,URL permanente
+thumbnail,http://http2.mlstatic.com/D_123456-MLA123456.jpg,URL de miniatura
+pictures[0].id,123456-MLA123456_1,ID de la imagen
+pictures[0].url,http://http2.mlstatic.com/D_123456-MLA123456.jpg,URL de la imagen
+pictures[0].secure_url,https://http2.mlstatic.com/D_123456-MLA123456.jpg,URL segura de la imagen
+video_id,,ID del video
+descriptions[0].id,MLA123456-1234567890123456,ID de la descripción
+accepts_mercadopago,true,Acepta MercadoPago
+shipping.mode,me2,Modo de envío
+shipping.free_shipping,false,Envío gratis
+shipping.logistic_type,xd_drop_off,Tipo logístico
+shipping.store_pick_up,false,Retiro en tienda
+international_delivery_mode,none,Modo de entrega internacional
+seller_address.city.name,Buenos Aires,Ciudad del vendedor
+seller_address.state.name,Capital Federal,Provincia del vendedor
+seller_address.country.id,AR,ID del país
+seller_address.country.name,Argentina,Nombre del país
+status,active,Estado de la publicación
+date_created,2016-02-20T10:00:00.000-04:00,Fecha de creación
+last_updated,2016-02-25T15:00:00.000-04:00,Última actualización
+catalog_listing,false,Publicación de catálogo
+

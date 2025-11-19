@@ -1,0 +1,31 @@
+Campo,Valor,Descripción
+item_id,MLA123456,ID del ítem
+rating_levels.one_star,0,Calificaciones de 1 estrella
+rating_levels.two_star,0,Calificaciones de 2 estrellas
+rating_levels.three_star,1,Calificaciones de 3 estrellas
+rating_levels.four_star,2,Calificaciones de 4 estrellas
+rating_levels.five_star,12,Calificaciones de 5 estrellas
+reviews[0].id,1234567890,ID de la reseña
+reviews[0].date_created,2016-02-20T10:00:00.000-04:00,Fecha de creación
+reviews[0].status,published,Estado de la reseña
+reviews[0].title,Excelente producto,Título de la reseña
+reviews[0].content,El producto llegó en perfecto estado y antes de lo esperado.,Contenido de la reseña
+reviews[0].rating,5,Calificación
+reviews[0].likes,3,Me gusta
+reviews[0].dislikes,0,No me gusta
+reviews[0].reviewer.id,123456789,ID del reseñador
+reviews[0].reviewer.nickname,COMPRADOR123,Nickname del reseñador
+reviews[1].id,1234567891,ID de la reseña
+reviews[1].date_created,2016-02-21T10:00:00.000-04:00,Fecha de creación
+reviews[1].status,published,Estado de la reseña
+reviews[1].title,Buen producto,Título de la reseña
+reviews[1].content,Cumple con las expectativas.,Contenido de la reseña
+reviews[1].rating,4,Calificación
+reviews[1].likes,1,Me gusta
+reviews[1].dislikes,0,No me gusta
+reviews[1].reviewer.id,987654321,ID del reseñador
+reviews[1].reviewer.nickname,COMPRADOR456,Nickname del reseñador
+paging.total,15,Total de reseñas
+paging.offset,0,Offset de paginación
+paging.limit,50,Límite de resultados
+

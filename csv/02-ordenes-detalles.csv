@@ -1,0 +1,39 @@
+Campo,Valor,Descripción
+id,1068825849,ID de la orden
+comments,,Comentarios de la orden
+status,paid,Estado de la orden
+status_detail.description,Orden pagada,Descripción del estado
+status_detail.code,,Código del estado
+date_created,2016-02-25T15:53:38.000-04:00,Fecha de creación
+date_closed,2016-02-25T15:53:38.000-04:00,Fecha de cierre
+last_updated,2016-02-25T15:53:38.000-04:00,Última actualización
+order_items[0].item.id,MLA123456,ID del ítem
+order_items[0].item.title,Producto de ejemplo,Título del producto
+order_items[0].item.category_id,MLA3530,ID de categoría
+order_items[0].item.variation_id,,ID de variación
+order_items[0].item.seller_sku,SKU123,SKU del vendedor
+order_items[0].quantity,1,Cantidad
+order_items[0].unit_price,100.0,Precio unitario
+order_items[0].full_unit_price,100.0,Precio unitario completo
+order_items[0].currency_id,ARS,Moneda
+total_amount,100.0,Monto total
+currency_id,ARS,Moneda de la orden
+buyer.id,123456789,ID del comprador
+buyer.nickname,COMPRADOR123,Nickname del comprador
+buyer.email,comprador@example.com,Email del comprador
+buyer.first_name,Juan,Nombre del comprador
+buyer.last_name,Pérez,Apellido del comprador
+seller.id,987654321,ID del vendedor
+seller.nickname,VENDEDOR123,Nickname del vendedor
+payments[0].id,1234567890,ID del pago
+payments[0].transaction_amount,100.0,Monto de la transacción
+payments[0].currency_id,ARS,Moneda del pago
+payments[0].status,approved,Estado del pago
+payments[0].status_detail,accredited,Detalle del estado
+payments[0].date_created,2016-02-25T15:53:38.000-04:00,Fecha de creación del pago
+payments[0].date_approved,2016-02-25T15:53:38.000-04:00,Fecha de aprobación
+shipping.id,123456789,ID del envío
+shipping.shipment_type,shipping,Tipo de envío
+shipping.status,ready_to_ship,Estado del envío
+shipping.date_created,2016-02-25T15:53:38.000-04:00,Fecha de creación del envío
+

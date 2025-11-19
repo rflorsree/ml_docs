@@ -1,0 +1,32 @@
+Campo,Valor,Descripción
+paging.total,1,Total de resultados
+paging.offset,0,Offset de paginación
+paging.limit,50,Límite de resultados
+results[0].id,1234567890,ID del reclamo
+results[0].order_id,1068825849,ID de la orden
+results[0].status,opened,Estado del reclamo
+results[0].status_detail,claim_opened,Detalle del estado
+results[0].date_created,2016-02-26T10:00:00.000-04:00,Fecha de creación
+results[0].date_updated,2016-02-26T10:00:00.000-04:00,Fecha de actualización
+results[0].claim_type,product_not_received,Tipo de reclamo
+results[0].reason,El producto no fue recibido,Razón del reclamo
+results[0].claimant.id,123456789,ID del reclamante
+results[0].claimant.nickname,COMPRADOR123,Nickname del reclamante
+results[0].claimant.user_type,buyer,Tipo de usuario reclamante
+results[0].defendant.id,987654321,ID del demandado
+results[0].defendant.nickname,VENDEDOR123,Nickname del demandado
+results[0].defendant.user_type,seller,Tipo de usuario demandado
+results[0].item.id,MLA123456,ID del ítem
+results[0].item.title,Producto de ejemplo,Título del producto
+results[0].item.category_id,MLA3530,ID de categoría
+results[0].messages[0].id,9876543210,ID del mensaje
+results[0].messages[0].from.id,123456789,ID del remitente
+results[0].messages[0].from.nickname,COMPRADOR123,Nickname del remitente
+results[0].messages[0].to.id,987654321,ID del destinatario
+results[0].messages[0].to.nickname,VENDEDOR123,Nickname del destinatario
+results[0].messages[0].text,No recibí el producto,Texto del mensaje
+results[0].messages[0].date_created,2016-02-26T10:00:00.000-04:00,Fecha de creación del mensaje
+results[0].messages[0].status,read,Estado del mensaje
+results[0].amount,100.0,Monto del reclamo
+results[0].currency_id,ARS,Moneda
+

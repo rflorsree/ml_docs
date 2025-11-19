@@ -1,0 +1,29 @@
+Campo,Valor,Descripción
+id,1234567890,ID del reclamo
+order_id,1068825849,ID de la orden
+status,opened,Estado del reclamo
+status_detail,claim_opened,Detalle del estado
+date_created,2016-02-26T10:00:00.000-04:00,Fecha de creación
+date_updated,2016-02-26T10:00:00.000-04:00,Fecha de actualización
+claim_type,product_not_received,Tipo de reclamo
+reason,El producto no fue recibido,Razón del reclamo
+claimant.id,123456789,ID del reclamante
+claimant.nickname,COMPRADOR123,Nickname del reclamante
+claimant.user_type,buyer,Tipo de usuario reclamante
+defendant.id,987654321,ID del demandado
+defendant.nickname,VENDEDOR123,Nickname del demandado
+defendant.user_type,seller,Tipo de usuario demandado
+item.id,MLA123456,ID del ítem
+item.title,Producto de ejemplo,Título del producto
+item.category_id,MLA3530,ID de categoría
+messages[0].id,9876543210,ID del mensaje
+messages[0].from.id,123456789,ID del remitente
+messages[0].from.nickname,COMPRADOR123,Nickname del remitente
+messages[0].to.id,987654321,ID del destinatario
+messages[0].to.nickname,VENDEDOR123,Nickname del destinatario
+messages[0].text,No recibí el producto,Texto del mensaje
+messages[0].date_created,2016-02-26T10:00:00.000-04:00,Fecha de creación del mensaje
+messages[0].status,read,Estado del mensaje
+amount,100.0,Monto del reclamo
+currency_id,ARS,Moneda
+

@@ -1,0 +1,44 @@
+Campo,Valor,Descripción
+query,,
+display,complete,
+paging.total,1,Total de resultados
+paging.offset,0,Offset de paginación
+paging.limit,50,Límite de resultados
+results[0].id,1068825849,ID de la orden
+results[0].comments,,Comentarios de la orden
+results[0].status,paid,Estado de la orden
+results[0].status_detail.description,Orden pagada,Descripción del estado
+results[0].status_detail.code,,Código del estado
+results[0].date_created,2016-02-25T15:53:38.000-04:00,Fecha de creación
+results[0].date_closed,2016-02-25T15:53:38.000-04:00,Fecha de cierre
+results[0].last_updated,2016-02-25T15:53:38.000-04:00,Última actualización
+results[0].order_items[0].item.id,MLA123456,ID del ítem
+results[0].order_items[0].item.title,Producto de ejemplo,Título del producto
+results[0].order_items[0].item.category_id,MLA3530,ID de categoría
+results[0].order_items[0].item.variation_id,,ID de variación
+results[0].order_items[0].item.seller_sku,SKU123,SKU del vendedor
+results[0].order_items[0].quantity,1,Cantidad
+results[0].order_items[0].unit_price,100.0,Precio unitario
+results[0].order_items[0].full_unit_price,100.0,Precio unitario completo
+results[0].order_items[0].currency_id,ARS,Moneda
+results[0].total_amount,100.0,Monto total
+results[0].currency_id,ARS,Moneda de la orden
+results[0].buyer.id,123456789,ID del comprador
+results[0].buyer.nickname,COMPRADOR123,Nickname del comprador
+results[0].buyer.email,comprador@example.com,Email del comprador
+results[0].buyer.first_name,Juan,Nombre del comprador
+results[0].buyer.last_name,Pérez,Apellido del comprador
+results[0].seller.id,987654321,ID del vendedor
+results[0].seller.nickname,VENDEDOR123,Nickname del vendedor
+results[0].payments[0].id,1234567890,ID del pago
+results[0].payments[0].transaction_amount,100.0,Monto de la transacción
+results[0].payments[0].currency_id,ARS,Moneda del pago
+results[0].payments[0].status,approved,Estado del pago
+results[0].payments[0].status_detail,accredited,Detalle del estado
+results[0].payments[0].date_created,2016-02-25T15:53:38.000-04:00,Fecha de creación del pago
+results[0].payments[0].date_approved,2016-02-25T15:53:38.000-04:00,Fecha de aprobación
+results[0].shipping.id,123456789,ID del envío
+results[0].shipping.shipment_type,shipping,Tipo de envío
+results[0].shipping.status,ready_to_ship,Estado del envío
+results[0].shipping.date_created,2016-02-25T15:53:38.000-04:00,Fecha de creación del envío
+

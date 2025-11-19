@@ -1,0 +1,28 @@
+Campo,Valor,Descripción
+id,1234567890,ID del pago
+transaction_amount,100.0,Monto de la transacción
+currency_id,ARS,Moneda
+status,approved,Estado del pago
+status_detail,accredited,Detalle del estado
+operation_type,regular_payment,Tipo de operación
+date_created,2016-02-25T15:53:38.000-04:00,Fecha de creación
+date_approved,2016-02-25T15:53:38.000-04:00,Fecha de aprobación
+date_last_updated,2016-02-25T15:53:38.000-04:00,Última actualización
+money_release_date,2016-02-27T15:53:38.000-04:00,Fecha de liberación del dinero
+payment_method_id,visa,ID del método de pago
+payment_type_id,credit_card,Tipo de pago
+collector.id,987654321,ID del cobrador
+collector.nickname,VENDEDOR123,Nickname del cobrador
+payer.id,123456789,ID del pagador
+payer.email,comprador@example.com,Email del pagador
+payer.identification.type,DNI,Tipo de identificación
+payer.identification.number,12345678,Número de identificación
+order.id,1068825849,ID de la orden
+order.type,mercadolibre,Tipo de orden
+external_reference,REF123456,Referencia externa
+description,Pago de orden #1068825849,Descripción del pago
+fee_details[0].type,mercadopago_fee,Tipo de comisión
+fee_details[0].amount,4.9,Monto de la comisión
+fee_details[0].fee_payer,collector,Quién paga la comisión
+net_amount,95.1,Monto neto
+

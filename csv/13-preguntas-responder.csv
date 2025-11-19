@@ -1,0 +1,8 @@
+Campo,Valor,Descripción
+id,123456789,ID de la respuesta
+question_id,3957150025,ID de la pregunta
+text,Sí, el producto tiene garantía de 12 meses.,Texto de la respuesta
+status,ACTIVE,Estado de la respuesta
+date_created,2016-02-26T11:00:00.000-04:00,Fecha de creación
+date_updated,2016-02-26T11:00:00.000-04:00,Fecha de actualización
+

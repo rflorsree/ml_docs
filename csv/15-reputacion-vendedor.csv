@@ -1,0 +1,32 @@
+Campo,Valor,Descripción
+user_id,987654321,ID del usuario
+level_id,5_green,Nivel de reputación
+power_seller_status,platinum,Estado de vendedor destacado
+transactions.period,historic,Período de transacciones
+transactions.total,150,Total de transacciones
+transactions.completed,145,Transacciones completadas
+transactions.canceled,5,Transacciones canceladas
+transactions.ratings.positive,140,Calificaciones positivas
+transactions.ratings.neutral,3,Calificaciones neutras
+transactions.ratings.negative,2,Calificaciones negativas
+transactions.reviews.total,145,Total de reseñas
+transactions.reviews.paid,145,Reseñas pagas
+transactions.reviews.free,0,Reseñas gratuitas
+metrics.sales.period,60 days,Período de ventas
+metrics.sales.completed,50,Ventas completadas
+metrics.claims.period,60 days,Período de reclamos
+metrics.claims.rate,0.02,Tasa de reclamos
+metrics.claims.value,1,Valor de reclamos
+metrics.claims.excluded.rate,0,Tasa de reclamos excluidos
+metrics.claims.excluded.value,0,Valor de reclamos excluidos
+metrics.delayed_handling_time.period,60 days,Período de tiempo de manejo retrasado
+metrics.delayed_handling_time.rate,0.05,Tasa de tiempo de manejo retrasado
+metrics.delayed_handling_time.value,2,Valor de tiempo de manejo retrasado
+metrics.delayed_handling_time.excluded.rate,0,Tasa excluida
+metrics.delayed_handling_time.excluded.value,0,Valor excluido
+metrics.cancellations.period,60 days,Período de cancelaciones
+metrics.cancellations.rate,0.03,Tasa de cancelaciones
+metrics.cancellations.value,1,Valor de cancelaciones
+metrics.cancellations.excluded.rate,0,Tasa de cancelaciones excluidas
+metrics.cancellations.excluded.value,0,Valor de cancelaciones excluidas
+

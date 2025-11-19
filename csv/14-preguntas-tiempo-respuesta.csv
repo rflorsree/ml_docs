@@ -1,0 +1,10 @@
+Campo,Valor,Descripción
+user_id,987654321,ID del usuario
+total.response_time,22,Tiempo de respuesta total (horas)
+weekend.response_time,8,Tiempo de respuesta en fin de semana (horas)
+weekend.sales_percent_increase,,Incremento porcentual de ventas en fin de semana
+weekdays_working_hours.response_time,8,Tiempo de respuesta en días hábiles horario laboral (horas)
+weekdays_working_hours.sales_percent_increase,,Incremento porcentual de ventas en horario laboral
+weekdays_extra_hours.response_time,72,Tiempo de respuesta en días hábiles fuera de horario (horas)
+weekdays_extra_hours.sales_percent_increase,10,Incremento porcentual de ventas fuera de horario
+

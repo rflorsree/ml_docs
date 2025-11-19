@@ -1,0 +1,21 @@
+Campo,Valor,Descripción
+paging.total,1,Total de resultados
+paging.offset,0,Offset de paginación
+paging.limit,50,Límite de resultados
+results[0].id,MLA123456,ID del ítem
+results[0].title,Producto de ejemplo,Título del producto
+results[0].category_id,MLA3530,ID de categoría
+results[0].price,100.0,Precio
+results[0].currency_id,ARS,Moneda
+results[0].available_quantity,10,Cantidad disponible
+results[0].sold_quantity,5,Cantidad vendida
+results[0].status,active,Estado de la publicación
+results[0].listing_type_id,gold_special,ID del tipo de publicación
+results[0].condition,new,Condición del producto
+results[0].permalink,https://articulo.mercadolibre.com.ar/MLA-123456,URL permanente
+results[0].thumbnail,http://http2.mlstatic.com/D_123456-MLA123456.jpg,URL de miniatura
+results[0].pictures[0].id,123456-MLA123456_1,ID de la imagen
+results[0].pictures[0].url,http://http2.mlstatic.com/D_123456-MLA123456.jpg,URL de la imagen
+results[0].date_created,2016-02-20T10:00:00.000-04:00,Fecha de creación
+results[0].last_updated,2016-02-25T15:00:00.000-04:00,Última actualización
+
